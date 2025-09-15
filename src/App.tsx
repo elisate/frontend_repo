@@ -5,8 +5,9 @@ import LayoutHandling from "./Layout/Layout";
 import Register from "./components/Register";
 import LoginForm from "./components/Login";
 import RegistarationForm from "./components/RegistrationForm";
-import DashboardLayout from "./dashboardComponets/dashBoardLayout";
-import Dashboard from "./dashboardComponets/Dashboord";
+import DashboardLayout from "./dashaboardComponets/dashboardLayout";
+import Dashboard from "./dashaboardComponets/dashboard";
+import Orders from "./dashaboardComponets/Orders";
 
 function App() {
 
@@ -19,13 +20,17 @@ function App() {
     <Route path="/Home" element={<HomePage/>}/>
     <Route path="/services" element={<ServicePage/>}/>
     </Route>
+
     <Route path="/login" element={<LoginForm/>}/>
     <Route path="/register" element={<RegistarationForm/>}/>
+
     <Route path="/dashboard" element={<DashboardLayout/>}>
-    <Route index element={<Dashboard/>}/>
-    <Route path="/dashboard/homeDashboard" element={<Dashboard/>}/>
+    <Route  index element={<Dashboard/>}/>
+    <Route path="/dashboard/new" element={<Dashboard/>}/>
+    <Route path="/dashboard/orders" element={<Orders/>}/>
 
     </Route>
+  
   </Routes>
   </BrowserRouter>
   )
