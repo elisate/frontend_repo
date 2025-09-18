@@ -8,6 +8,7 @@ import RegistarationForm from "./components/RegistrationForm";
 import DashboardLayout from "./dashaboardComponets/dashboardLayout";
 import Dashboard from "./dashaboardComponets/dashboard";
 import Orders from "./dashaboardComponets/Orders";
+import SinglePage from "./components/Singele";
 
 function App() {
 
@@ -19,6 +20,7 @@ function App() {
     <Route index element={<HomePage/>}/>
     <Route path="/Home" element={<HomePage/>}/>
     <Route path="/services" element={<ServicePage/>}/>
+    <Route path="/singleCard/:id" element={<SinglePage/>}/>
     </Route>
 
     <Route path="/login" element={<LoginForm/>}/>

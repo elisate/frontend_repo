@@ -2,15 +2,14 @@
 import pic1 from "../assets/pict1.jpg";
 import pic2 from "../assets/pic2.jpg";
 import pic3 from "../assets/pic3.jpg";
-interface Card {
+import { useNavigate } from "react-router-dom";
+export interface Card {
     id: number,
     cardtitle: string,
     cardContet: string,
     cardImage: string,
 }
-
-function ServicePage() {
-    const serviceCard: Card[] = [
+ export const serviceCard: Card[] = [
         {
             id: 1,
             cardtitle: "Software Development",
@@ -31,6 +30,16 @@ function ServicePage() {
         }
 
     ]
+
+function ServicePage() {
+    const navigate = useNavigate();
+
+    const handleSinglePage = (id:number) => {
+        navigate(`/singleCard/${id}`);
+        
+     }
+
+   
     return (
         <div className="flex flex-row justify-between p-5">
             {serviceCard.map((item, index) => (
@@ -40,7 +49,7 @@ function ServicePage() {
                     </div>
                     <div>{item.cardtitle}</div>
                     <div>{item.cardContet}</div>
-                    <div><span>Read More</span></div>
+                    <div className="cursor-pointer"><span onClick={()=>{handleSinglePage(item.id)}}>Read More</span></div>
                 </div>
             ))}
         </div>
