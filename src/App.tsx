@@ -9,6 +9,8 @@ import DashboardLayout from "./dashaboardComponets/dashboardLayout";
 import Dashboard from "./dashaboardComponets/dashboard";
 import Orders from "./dashaboardComponets/Orders";
 import SinglePage from "./components/Singele";
+import Project from "./components/Project";
+import ViewSingleData from "./components/viewTableData";
 
 function App() {
 
@@ -21,6 +23,8 @@ function App() {
     <Route path="/Home" element={<HomePage/>}/>
     <Route path="/services" element={<ServicePage/>}/>
     <Route path="/singleCard/:id" element={<SinglePage/>}/>
+    <Route path="/projects" element={<Project/>}/>
+    <Route path="/singleView/:id" element={<ViewSingleData/>}/>
     </Route>
 
     <Route path="/login" element={<LoginForm/>}/>
