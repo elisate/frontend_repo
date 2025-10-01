@@ -2,7 +2,6 @@ import HomePage from "./components/Home";
 import ServicePage from "./components/Service";
 import { BrowserRouter,Routes,Route } from "react-router-dom";
 import LayoutHandling from "./Layout/Layout";
-import Register from "./components/Register";
 import LoginForm from "./components/Login";
 import RegistarationForm from "./components/RegistrationForm";
 import DashboardLayout from "./dashaboardComponets/dashboardLayout";

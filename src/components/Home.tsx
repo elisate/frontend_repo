@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useEffect } from "react";
 import axios from "axios";
 const HomePage = () => {
-const [product,setProduct]= useState([]);
+const [_product,setProduct]= useState([]);
 
 useEffect(()=>{ 
     const fetchProduct = async()=>{

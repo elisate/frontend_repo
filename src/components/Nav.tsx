@@ -1,9 +1,8 @@
 
 import { Link } from "react-router-dom";
-import { useState } from "react";
 
 function Navbar(){
-    const[modal,setModal]=useState<boolean>(false);
+
     return(
         <div className=" flex flex-row justify-between p-2">
             <><img src="" alt="logo"/></>
