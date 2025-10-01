@@ -22,7 +22,11 @@ export default function ProductsTable() {
             console.log("error while calling get products api", error);
 
         }
-    }, [])
+
+
+
+
+                                   }, [])
     return (
         <table>
             <thead>
