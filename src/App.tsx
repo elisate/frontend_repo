@@ -25,6 +25,7 @@ function App() {
     <Route path="/projects" element={<Project/>}/>
     <Route path="/singleView/:id" element={<ViewSingleData/>}/>
     <Route path="/product" element={<Product/>}/>
+    {/* ///----------------------- */}
     <Route path="/producttable" element={<ProductsTable/>}/>
     </Route>
 
